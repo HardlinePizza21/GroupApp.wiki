@@ -1,1 +1,1 @@
-aca el diseño del despliegue
+<img width="1440" height="1880" alt="image" src="https://github.com/user-attachments/assets/48d82fc2-e01f-471d-a9c7-e1c3e603556b" />
