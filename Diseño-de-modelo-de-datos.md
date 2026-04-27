@@ -1,1 +1,1 @@
-diseño del modelo de datos
+<img width="1440" height="3402" alt="image" src="https://github.com/user-attachments/assets/58215d2f-0d98-4a81-9c5e-776a4943b346" />
